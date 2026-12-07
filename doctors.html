@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareFlow - Doctor Management</title>
+    <link rel="stylesheet" href="css/doctors.css">
+</head>
+<body>
+
+    <header>
+        <h1>CareFlow</h1>
+        <nav>
+            <a href="index.html">Patients</a>
+            <a href="doctors.html">Doctors</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Doctor Management</h2>
+
+        <section class="doctor-form">
+            <h3>Register New Doctor</h3>
+
+            <form id="doctorForm">
+                <input type="text" id="doctorName"
+                    placeholder="Doctor Name" required>
+
+                <input type="text" id="specialization"
+                    placeholder="Specialization" required>
+
+                <input type="text" id="qualification"
+                    placeholder="Qualification" required>
+
+                <input type="number" id="experience"
+                    placeholder="Experience (years)" min="0" required>
+
+                <input type="tel" id="phone"
+                    placeholder="Phone Number" required>
+
+                <input type="email" id="email"
+                    placeholder="Email Address" required>
+
+                <button type="submit">Register Doctor</button>
+            </form>
+        </section>
+
+        <section class="doctor-list">
+            <h3>Registered Doctors</h3>
+
+            <div class="filters">
+                <input type="text" id="searchDoctor"
+                    placeholder="Search by name or ID">
+
+                <select id="filterSpecialization">
+                    <option value="">All Specializations</option>
+                    <option value="Cardiology">Cardiology</option>
+                    <option value="Neurology">Neurology</option>
+                    <option value="Orthopedics">Orthopedics</option>
+                    <option value="Dermatology">Dermatology</option>
+                    <option value="General Medicine">General Medicine</option>
+                </select>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Specialization</th>
+                        <th>Qualification</th>
+                        <th>Experience</th>
+                        <th>Phone</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="doctorTableBody"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="js/doctors.js"></script>
+</body>
+</html>
